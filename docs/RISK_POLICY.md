@@ -1,0 +1,2 @@
+# Risk Policy (initial paper parameters, not live-optimal)
+Capital $800 virtual. Risk/trade 0.5% ($4). Daily loss breaker -3% ($24, UTC day reset). Cumulative drawdown breaker -5% ($40). Max exposure 100%, leverage 1x. No martingale, no loss-chasing adds, no withdrawals/transfers, no automatic risk-limit increases. RiskEngine authority > strategy layer. Kill switch, idempotency, reconciliation, stale-data protection required before any live review.

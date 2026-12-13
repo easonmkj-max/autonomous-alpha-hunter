@@ -1,0 +1,208 @@
+{
+  "experiment": "002",
+  "generated_utc": "2026-12-13T17:14:54Z",
+  "question": "Does momentum have edge after costs? IS/OOS + fee sensitivity",
+  "products": {
+    "BTC-USD": {
+      "bars": 1456,
+      "buy_hold_is_pct": 444.58,
+      "buy_hold_oos_pct": -60.52,
+      "momentum_params": {
+        "10/30": {
+          "is_net_pct": 20.279,
+          "is_dd_pct": 6.921,
+          "oos_net_pct": -5.61,
+          "oos_dd_pct": 5.918,
+          "oos_trades": 14,
+          "oos_fees": 16.22
+        },
+        "20/50": {
+          "is_net_pct": -5.128,
+          "is_dd_pct": 5.128,
+          "oos_net_pct": -5.112,
+          "oos_dd_pct": 5.759,
+          "oos_trades": 16,
+          "oos_fees": 18.62
+        },
+        "50/200": {
+          "is_net_pct": -5.61,
+          "is_dd_pct": 5.61,
+          "oos_net_pct": -5.61,
+          "oos_dd_pct": 7.265,
+          "oos_trades": 14,
+          "oos_fees": 16.22
+        }
+      },
+      "all_strategies_oos": {
+        "Alpha-01-Momentum": {
+          "net_pct": -5.61,
+          "dd_pct": 5.918,
+          "trades": 14,
+          "fees": 16.22,
+          "halted": true
+        },
+        "Alpha-03-MeanReversion": {
+          "net_pct": -5.61,
+          "dd_pct": 5.61,
+          "trades": 14,
+          "fees": 16.22,
+          "halted": true
+        },
+        "Alpha-03b-VolBreakout": {
+          "net_pct": -1.406,
+          "dd_pct": 3.903,
+          "trades": 24,
+          "fees": 28.53,
+          "halted": false
+        },
+        "Alpha-06-RSI-Proxy": {
+          "net_pct": -5.178,
+          "dd_pct": 6.795,
+          "trades": 22,
+          "fees": 25.82,
+          "halted": true
+        }
+      },
+      "fee_sensitivity_oos_mom20_50": {
+        "0.0": -5.334,
+        "0.001": -5.402,
+        "0.004": -5.042,
+        "0.006": -5.112
+      }
+    },
+    "ETH-USD": {
+      "bars": 1456,
+      "buy_hold_is_pct": 188.82,
+      "buy_hold_oos_pct": -67.27,
+      "momentum_params": {
+        "10/30": {
+          "is_net_pct": -5.351,
+          "is_dd_pct": 5.351,
+          "oos_net_pct": -5.589,
+          "oos_dd_pct": 5.846,
+          "oos_trades": 26,
+          "oos_fees": 30.35
+        },
+        "20/50": {
+          "is_net_pct": -5.192,
+          "is_dd_pct": 5.192,
+          "oos_net_pct": -5.61,
+          "oos_dd_pct": 6.56,
+          "oos_trades": 14,
+          "oos_fees": 16.22
+        },
+        "50/200": {
+          "is_net_pct": -5.61,
+          "is_dd_pct": 5.61,
+          "oos_net_pct": -5.61,
+          "oos_dd_pct": 7.605,
+          "oos_trades": 14,
+          "oos_fees": 16.22
+        }
+      },
+      "all_strategies_oos": {
+        "Alpha-01-Momentum": {
+          "net_pct": -5.589,
+          "dd_pct": 5.846,
+          "trades": 26,
+          "fees": 30.35,
+          "halted": true
+        },
+        "Alpha-03-MeanReversion": {
+          "net_pct": -5.61,
+          "dd_pct": 5.61,
+          "trades": 14,
+          "fees": 16.22,
+          "halted": true
+        },
+        "Alpha-03b-VolBreakout": {
+          "net_pct": -5.044,
+          "dd_pct": 5.044,
+          "trades": 16,
+          "fees": 18.67,
+          "halted": true
+        },
+        "Alpha-06-RSI-Proxy": {
+          "net_pct": -4.871,
+          "dd_pct": 5.913,
+          "trades": 24,
+          "fees": 28.34,
+          "halted": true
+        }
+      },
+      "fee_sensitivity_oos_mom20_50": {
+        "0.0": -5.123,
+        "0.001": -5.049,
+        "0.004": -5.635,
+        "0.006": -5.61
+      }
+    },
+    "SOL-USD": {
+      "bars": 1456,
+      "buy_hold_is_pct": 968.03,
+      "buy_hold_oos_pct": -75.54,
+      "momentum_params": {
+        "10/30": {
+          "is_net_pct": -5.61,
+          "is_dd_pct": 5.61,
+          "oos_net_pct": -5.61,
+          "oos_dd_pct": 5.993,
+          "oos_trades": 14,
+          "oos_fees": 16.22
+        },
+        "20/50": {
+          "is_net_pct": -5.61,
+          "is_dd_pct": 5.61,
+          "oos_net_pct": -5.61,
+          "oos_dd_pct": 5.61,
+          "oos_trades": 14,
+          "oos_fees": 16.22
+        },
+        "50/200": {
+          "is_net_pct": -5.61,
+          "is_dd_pct": 8.049,
+          "oos_net_pct": -5.61,
+          "oos_dd_pct": 9.784,
+          "oos_trades": 14,
+          "oos_fees": 16.22
+        }
+      },
+      "all_strategies_oos": {
+        "Alpha-01-Momentum": {
+          "net_pct": -5.61,
+          "dd_pct": 5.993,
+          "trades": 14,
+          "fees": 16.22,
+          "halted": true
+        },
+        "Alpha-03-MeanReversion": {
+          "net_pct": -5.285,
+          "dd_pct": 5.285,
+          "trades": 18,
+          "fees": 20.87,
+          "halted": true
+        },
+        "Alpha-03b-VolBreakout": {
+          "net_pct": -1.072,
+          "dd_pct": 3.074,
+          "trades": 20,
+          "fees": 24.03,
+          "halted": false
+        },
+        "Alpha-06-RSI-Proxy": {
+          "net_pct": -5.61,
+          "dd_pct": 6.062,
+          "trades": 14,
+          "fees": 16.22,
+          "halted": true
+        }
+      },
+      "fee_sensitivity_oos_mom20_50": {
+        "0.0": -5.123,
+        "0.001": -5.049,
+        "0.004": -5.635,
+        "0.006": -5.61
+      }
+    }
+  }
+}

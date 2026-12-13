@@ -1,0 +1,44 @@
+{
+  "alloc0.1_lb14": {
+    "net_pct": 12.21,
+    "dd_pct": 5.13,
+    "trades": 32,
+    "fees": 17.62,
+    "halted": true
+  },
+  "alloc0.1_lb30": {
+    "net_pct": 31.31,
+    "dd_pct": 5.95,
+    "trades": 16,
+    "fees": 9.89,
+    "halted": true
+  },
+  "alloc0.1_lb60": {
+    "net_pct": 25.82,
+    "dd_pct": 5.86,
+    "trades": 18,
+    "fees": 10.54,
+    "halted": true
+  },
+  "alloc0.25_lb14": {
+    "net_pct": -6.24,
+    "dd_pct": 6.24,
+    "trades": 12,
+    "fees": 14.91,
+    "halted": true
+  },
+  "alloc0.25_lb30": {
+    "net_pct": -5.07,
+    "dd_pct": 5.07,
+    "trades": 8,
+    "fees": 10.0,
+    "halted": true
+  },
+  "alloc0.25_lb60": {
+    "net_pct": -6.04,
+    "dd_pct": 6.04,
+    "trades": 8,
+    "fees": 9.88,
+    "halted": true
+  }
+}

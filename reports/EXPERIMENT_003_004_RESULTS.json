@@ -1,0 +1,105 @@
+{
+  "experiment": "003-004",
+  "generated_utc": "2026-12-13T17:16:59Z",
+  "rs_rotation_full": {
+    "lb14_vtNone": {
+      "net_pct": 162.41,
+      "dd_pct": 58.29,
+      "trades": 122,
+      "fees": 1769.46
+    },
+    "lb14_vt0.4": {
+      "net_pct": 111.85,
+      "dd_pct": 41.42,
+      "trades": 122,
+      "fees": 783.07
+    },
+    "lb30_vtNone": {
+      "net_pct": 75.66,
+      "dd_pct": 63.71,
+      "trades": 86,
+      "fees": 1075.89
+    },
+    "lb30_vt0.4": {
+      "net_pct": 79.82,
+      "dd_pct": 47.86,
+      "trades": 86,
+      "fees": 633.37
+    },
+    "lb60_vtNone": {
+      "net_pct": 115.19,
+      "dd_pct": 55.91,
+      "trades": 66,
+      "fees": 592.21
+    },
+    "lb60_vt0.4": {
+      "net_pct": 148.75,
+      "dd_pct": 34.24,
+      "trades": 66,
+      "fees": 423.18
+    }
+  },
+  "rs_walk_forward_lb30": [
+    {
+      "net_pct": 205.21,
+      "dd_pct": 31.46,
+      "trades": 18,
+      "fees": 121.64
+    },
+    {
+      "net_pct": 4.83,
+      "dd_pct": 51.65,
+      "trades": 36,
+      "fees": 200.39
+    },
+    {
+      "net_pct": 53.43,
+      "dd_pct": 24.06,
+      "trades": 16,
+      "fees": 98.87
+    },
+    {
+      "net_pct": -19.8,
+      "dd_pct": 43.32,
+      "trades": 24,
+      "fees": 93.49
+    }
+  ],
+  "pairs_eth_btc": {
+    "net_pct": -5.3,
+    "dd_pct": 26.14,
+    "trades": 44,
+    "fees": 65.12
+  },
+  "ml_logistic": {
+    "BTC-USD": {
+      "net_pct": 0.0,
+      "dd_pct": 0,
+      "trades": 0,
+      "fees": 0.0,
+      "direction_accuracy_pct": 47.71,
+      "days": 1155
+    },
+    "ETH-USD": {
+      "net_pct": 0.0,
+      "dd_pct": 0,
+      "trades": 0,
+      "fees": 0.0,
+      "direction_accuracy_pct": 47.79,
+      "days": 1155
+    },
+    "SOL-USD": {
+      "net_pct": 0.0,
+      "dd_pct": 0,
+      "trades": 0,
+      "fees": 0.0,
+      "direction_accuracy_pct": 49.18,
+      "days": 1155
+    }
+  },
+  "buy_hold_full_pct": {
+    "BTC-USD": 118.59,
+    "ETH-USD": -2.44,
+    "SOL-USD": 176.35
+  }
+}

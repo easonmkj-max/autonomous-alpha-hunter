@@ -14,3 +14,6 @@ Paper only. Real funds: $0. No live-order code exists in this codebase.
 - Coinbase authenticated APIs, sandbox, fee tier, CA eligibility: not verified (no credentials, by design phase 1).
 ## Verdict so far
 Cash benchmark beat 11 of 12 strategy-symbol combos. No strategy passes Evidence Gate. No paper promotion, no live review.
+
+## Update 2026-12-13 (Experiments 002-004)
+Multi-year daily IS/OOS + RS rotation + pairs + ML walk-forward complete and pushed to GitHub (easonmkj-max/autonomous-alpha-hunter, private). Workflows not pushed: GitHub App lacks workflows permission (403). Verdict unchanged: 0 strategies pass Evidence Gate; cash remains champion on risk-adjusted basis; momentum = loss avoidance; ML accuracy <50% and correctly never traded.

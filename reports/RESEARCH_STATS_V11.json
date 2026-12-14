@@ -1,0 +1,233 @@
+{
+  "BTC-USD": {
+    "metrics": {
+      "net_return_pct": 126.13,
+      "cagr_pct": 23.8,
+      "max_drawdown_pct": 37.5,
+      "drawdown_duration_periods": 348,
+      "ulcer_index": 16.85,
+      "sharpe": 0.797,
+      "sortino": 1.261,
+      "calmar": 0.635,
+      "win_rate_pct": 29.18,
+      "avg_win_pct": 1.749,
+      "avg_loss_pct": -1.466,
+      "expectancy_pct": 0.0741,
+      "profit_factor": 1.17,
+      "median_pct": -0.0,
+      "n": 1395
+    },
+    "bootstrap_expectancy": {
+      "stat": "mean",
+      "ci95_low": -0.000173,
+      "ci95_high": 0.001674,
+      "zero_in_ci": true
+    },
+    "bootstrap_sharpe": {
+      "stat": "sharpe",
+      "ci95_low": -0.187944,
+      "ci95_high": 1.765376,
+      "zero_in_ci": true
+    },
+    "monte_carlo_trades": {
+      "paths": 10000,
+      "median_ending_equity": 1.2484,
+      "p5": 1.2484,
+      "p25": 1.2484,
+      "p75": 1.2484,
+      "p95": 1.2484,
+      "median_max_dd_pct": 8.45,
+      "p95_max_dd_pct": 13.16,
+      "risk_of_ruin_pct": 0.0,
+      "prob_losing_pct": 0.0,
+      "median_longest_losing_streak": 4
+    },
+    "n_trades": 15,
+    "regime": {
+      "BEAR_HIGHVOL": {
+        "n": 12,
+        "mean_pct": 0.0,
+        "total_pct": 0.0
+      },
+      "BEAR_LOWVOL": {
+        "n": 211,
+        "mean_pct": 0.1168,
+        "total_pct": 25.14
+      },
+      "BEAR_MIDVOL": {
+        "n": 251,
+        "mean_pct": 0.1283,
+        "total_pct": 34.18
+      },
+      "BULL_HIGHVOL": {
+        "n": 9,
+        "mean_pct": 1.5753,
+        "total_pct": 14.37
+      },
+      "BULL_LOWVOL": {
+        "n": 323,
+        "mean_pct": 0.0171,
+        "total_pct": 2.49
+      },
+      "BULL_MIDVOL": {
+        "n": 450,
+        "mean_pct": 0.0747,
+        "total_pct": 25.82
+      }
+    }
+  },
+  "ETH-USD": {
+    "metrics": {
+      "net_return_pct": 108.9,
+      "cagr_pct": 21.26,
+      "max_drawdown_pct": 47.23,
+      "drawdown_duration_periods": 477,
+      "ulcer_index": 23.58,
+      "sharpe": 0.669,
+      "sortino": 1.068,
+      "calmar": 0.45,
+      "win_rate_pct": 25.3,
+      "avg_win_pct": 2.259,
+      "avg_loss_pct": -1.947,
+      "expectancy_pct": 0.076,
+      "profit_factor": 1.153,
+      "median_pct": -0.0,
+      "n": 1395
+    },
+    "bootstrap_expectancy": {
+      "stat": "mean",
+      "ci95_low": -0.000381,
+      "ci95_high": 0.001921,
+      "zero_in_ci": true
+    },
+    "bootstrap_sharpe": {
+      "stat": "sharpe",
+      "ci95_low": -0.348328,
+      "ci95_high": 1.652259,
+      "zero_in_ci": true
+    },
+    "monte_carlo_trades": {
+      "paths": 10000,
+      "median_ending_equity": 1.2291,
+      "p5": 1.2291,
+      "p25": 1.2291,
+      "p75": 1.2291,
+      "p95": 1.2291,
+      "median_max_dd_pct": 9.53,
+      "p95_max_dd_pct": 14.87,
+      "risk_of_ruin_pct": 0.0,
+      "prob_losing_pct": 0.0,
+      "median_longest_losing_streak": 3
+    },
+    "n_trades": 13,
+    "regime": {
+      "BEAR_HIGHVOL": {
+        "n": 149,
+        "mean_pct": 0.1579,
+        "total_pct": 23.56
+      },
+      "BEAR_LOWVOL": {
+        "n": 105,
+        "mean_pct": -0.0499,
+        "total_pct": -5.4
+      },
+      "BEAR_MIDVOL": {
+        "n": 352,
+        "mean_pct": 0.1618,
+        "total_pct": 57.79
+      },
+      "BULL_HIGHVOL": {
+        "n": 50,
+        "mean_pct": -0.0303,
+        "total_pct": -3.41
+      },
+      "BULL_LOWVOL": {
+        "n": 89,
+        "mean_pct": 0.163,
+        "total_pct": 14.87
+      },
+      "BULL_MIDVOL": {
+        "n": 511,
+        "mean_pct": 0.0292,
+        "total_pct": 2.01
+      }
+    }
+  },
+  "SOL-USD": {
+    "metrics": {
+      "net_return_pct": 65.55,
+      "cagr_pct": 14.1,
+      "max_drawdown_pct": 79.44,
+      "drawdown_duration_periods": 984,
+      "ulcer_index": 53.49,
+      "sharpe": 0.513,
+      "sortino": 0.814,
+      "calmar": 0.177,
+      "win_rate_pct": 24.66,
+      "avg_win_pct": 3.475,
+      "avg_loss_pct": -2.784,
+      "expectancy_pct": 0.0826,
+      "profit_factor": 1.107,
+      "median_pct": -0.0,
+      "n": 1395
+    },
+    "bootstrap_expectancy": {
+      "stat": "mean",
+      "ci95_low": -0.000805,
+      "ci95_high": 0.002498,
+      "zero_in_ci": true
+    },
+    "bootstrap_sharpe": {
+      "stat": "sharpe",
+      "ci95_low": -0.511014,
+      "ci95_high": 1.515232,
+      "zero_in_ci": true
+    },
+    "monte_carlo_trades": {
+      "paths": 10000,
+      "median_ending_equity": 1.454,
+      "p5": 1.454,
+      "p25": 1.454,
+      "p75": 1.454,
+      "p95": 1.454,
+      "median_max_dd_pct": 21.07,
+      "p95_max_dd_pct": 28.39,
+      "risk_of_ruin_pct": 57.93,
+      "prob_losing_pct": 0.0,
+      "median_longest_losing_streak": 4
+    },
+    "n_trades": 16,
+    "regime": {
+      "BEAR_HIGHVOL": {
+        "n": 130,
+        "mean_pct": 0.1162,
+        "total_pct": 12.43
+      },
+      "BEAR_LOWVOL": {
+        "n": 37,
+        "mean_pct": -0.3554,
+        "total_pct": -12.63
+      },
+      "BEAR_MIDVOL": {
+        "n": 387,
+        "mean_pct": -0.0056,
+        "total_pct": -11.59
+      },
+      "BULL_HIGHVOL": {
+        "n": 366,
+        "mean_pct": 0.2599,
+        "total_pct": 84.59
+      },
+      "BULL_LOWVOL": {
+        "n": 7,
+        "mean_pct": -0.0773,
+        "total_pct": -0.54
+      },
+      "BULL_MIDVOL": {
+        "n": 329,
+        "mean_pct": 0.0871,
+        "total_pct": 16.08
+      }
+    }
+  }
+}

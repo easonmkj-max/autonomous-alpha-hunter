@@ -1,0 +1,4 @@
+# Strategy Promotion Contract (pre-registered thresholds, rationale recorded)
+PAPER_CANDIDATE requires ALL: OOS expectancy >0 with bootstrap 95% CI excluding 0 (statistical, not narrative); cost-stress at 2x costs still positive; walk-forward majority folds positive AND worst fold within risk budget; max DD within 8% at research sizing; Monte Carlo p95 DD within budget and ruin(20%) <5%; no single regime contributing >70% of profit (beta check); >=100 trades or >=2 years daily (sample); no unresolved leakage/execution issue.
+FORWARD_PAPER: future data only, full signal log with git SHA. LIVE_CANDIDATE: forward sample >=100 trades or 6 months, live-vs-paper deviation within pre-set band. LIVE_LIMITED: minimal risk budget, scale only on realized fill evidence; significant deviation -> SUSPENDED automatically.
+Five questions every experiment: alpha or beta? alpha or regime? alpha or parameter mining? net of real costs? survives sequence reshuffle?

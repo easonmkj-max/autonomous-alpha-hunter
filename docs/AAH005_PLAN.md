@@ -1,0 +1,2 @@
+# AAH-005 Pre-registered Falsification Plan (blocked on files + data)
+Markets XAUUSD/EURUSD/NAS100, 15m + HTF regime filter. Ablation: full vs -EMA200 vs -RSI vs -ATR gate vs -RR gate vs structure-only. Each gate must show net EV contribution OOS, not just fewer trades. Fixed RR=2 vs dynamic exit; session splits; selection-bias check on RR filter. Parameters locked before run; no tuning on test set.
